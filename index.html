@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Генератор паролей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="password-app">
+    <h2>Генератор паролей</h2>
+
+    <input type="text" id="password" readonly placeholder="Нажмите 'Сгенерировать'">
+
+    <button id="copy">Копировать</button>
+    <button id="generate">Сгенерировать</button>
+
+    <div class="setting-row">
+        <label>Длина пароля: <span id="length-val">12</span></label>
+        <br>
+        <input type="range" id="length" min="4" max="32" value="12" style="width: 90%;">
+    </div>
+
+    <div class="setting-row">
+        <label><input type="checkbox" id="upper" checked> Заглавные буквы</label><br>
+        <label><input type="checkbox" id="lower" checked> Строчные буквы</label><br>
+        <label><input type="checkbox" id="numbers" checked> Цифры</label><br>
+        <label><input type="checkbox" id="symbols" checked> Спецсимволы</label>
+    </div>
+
+    <div id="error-msg" class="error"></div>
+
+    <div id="strength" class="strength">Надежность: - </div>
+
+    <button id="theme-toggle">Сменить тему</button>
+
+    <div class="author">
+        Автор: студентка№ 419 <br>
+        Заровская ЕКатерина Викторовна
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
